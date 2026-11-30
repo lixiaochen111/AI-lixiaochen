@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T06:48:40.350138Z",
+  "generated_at": "2026-11-30T07:31:51.048996Z",
   "window_hours": 24,
   "total_items": 0,
   "total_items_ai_raw": 0,
-  "total_items_raw": 2012,
-  "total_items_all_mode": 1844,
+  "total_items_raw": 1105,
+  "total_items_all_mode": 1023,
   "topic_filter": "ai_relevance_scoring_v0_4",
   "ai_relevance_threshold": 0.65,
   "ai_filter_stats": {
@@ -13,11 +13,11 @@
     "tier_1": 0,
     "tier_2": 0,
     "blacklisted": 0,
-    "items_before_filter": 1174,
+    "items_before_filter": 1105,
     "items_after_filter": 0,
     "filter_pass_rate": "0.0%"
   },
-  "archive_total": 42549,
+  "archive_total": 41511,
   "site_count": 14,
   "source_count": 0,
   "site_stats": [
@@ -25,19 +25,25 @@
       "site_id": "tophub",
       "site_name": "TopHub",
       "count": 0,
-      "raw_count": 1497
+      "raw_count": 803
+    },
+    {
+      "site_id": "aibase",
+      "site_name": "AIbase",
+      "count": 0,
+      "raw_count": 20
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
       "count": 0,
-      "raw_count": 107
+      "raw_count": 66
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "count": 0,
-      "raw_count": 134
+      "raw_count": 146
     },
     {
       "site_id": "followbuilders",
@@ -52,18 +58,6 @@
       "raw_count": 50
     },
     {
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "count": 0,
-      "raw_count": 203
-    },
-    {
-      "site_id": "aihot",
-      "site_name": "AI HOT",
-      "count": 0,
-      "raw_count": 1
-    },
-    {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "count": 0,
@@ -72,6 +66,12 @@
     {
       "site_id": "aibreakfast",
       "site_name": "AI Breakfast",
+      "count": 0,
+      "raw_count": 0
+    },
+    {
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
       "count": 0,
       "raw_count": 0
     },
@@ -94,8 +94,8 @@
       "raw_count": 0
     },
     {
-      "site_id": "aibase",
-      "site_name": "AIbase",
+      "site_id": "aihot",
+      "site_name": "AI HOT",
       "count": 0,
       "raw_count": 0
     },
